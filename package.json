@@ -1,0 +1,27 @@
+{
+  "name": "valley-deck-lab",
+  "version": "0.2.0",
+  "type": "module",
+  "description": "valley deck mesh",
+  "main": "index.js",
+  "exports": "./index.js",
+  "types": "index.d.ts",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "terrain",
+    "rtin",
+    "mesh",
+    "3d",
+    "webgl"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "pngjs": "7.0.0"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts"
+  ]
+}
